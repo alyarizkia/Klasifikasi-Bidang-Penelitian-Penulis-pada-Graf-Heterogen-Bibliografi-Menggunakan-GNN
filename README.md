@@ -1,8 +1,5 @@
 # Klasifikasi Bidang Penelitian Penulis pada Graf Heterogen Bibliografi Menggunakan Graph Neural Network
-Klasifikasi Bidang Penelitian Penulis pada Graf Heterogen Bibliografi DBLP Menggunakan Graph Neural Network
-# Klasifikasi Bidang Penelitian Penulis pada Graf Heterogen Bibliografi DBLP
-
-Proyek UAS mata kuliah **Graf Sains Data** (Kelompok 4, kelas 2023B, Universitas Negeri Surabaya).
+Proyek UAS mata kuliah **Graf Sains Data** (Kelompok 4, kelas 2023B).
 
 Proyek ini mengklasifikasikan bidang penelitian penulis (node *Author*) pada graf heterogen bibliografi DBLP menggunakan **Heterogeneous Graph Neural Network (HGNN)** berbasis GraphSAGE, lalu membandingkannya dengan model yang tidak memakai struktur graf.
 
