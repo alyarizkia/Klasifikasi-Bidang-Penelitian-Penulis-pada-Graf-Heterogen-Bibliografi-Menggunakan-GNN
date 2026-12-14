@@ -18,7 +18,7 @@ Dataset **DBLP** dari PyTorch Geometric (`torch_geometric.datasets.DBLP`), berup
 | Term | 7.723 | 50 | 0% |
 | Conference | 20 | tidak ada | - |
 
-| Relasi dasar | Jumlah edge |
+| Relasi | Jumlah edge |
 |---|---|
 | Author – Paper | 19.645 |
 | Paper – Term | 85.810 |
