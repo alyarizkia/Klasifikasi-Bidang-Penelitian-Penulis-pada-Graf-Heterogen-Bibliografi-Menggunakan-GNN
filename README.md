@@ -11,12 +11,12 @@ Dari 4.057 penulis pada dataset DBLP, hanya 400 penulis (9,86%) yang berlabel un
 
 Dataset **DBLP** dari PyTorch Geometric (`torch_geometric.datasets.DBLP`), berupa graf heterogen dengan 26.128 node dan 4 tipe node.
 
-| Tipe node | Jumlah | Fitur | Sparsity fitur | Keterangan |
+| Tipe node | Jumlah | Fitur | Sparsity fitur |
 |---|---|---|---|---|
-| Author | 4.057 | 334 | 96,40% | Bag-of-words kata kunci, node target |
-| Paper | 14.328 | 4.231 | 99,84% | |
+| Author | 4.057 | 334 | 96,40% |
+| Paper | 14.328 | 4.231 | 99,84% |
 | Term | 7.723 | 50 | 0% | Nilai kontinu |
-| Conference | 20 | tidak ada | - | Diberi *learnable embedding* 20×64 |
+| Conference | 20 | tidak ada | - |
 
 | Relasi dasar | Jumlah edge |
 |---|---|
